@@ -9,3 +9,6 @@ Utilisation de la librairie pandas pour traiter les Big Data.
 * On décide ensuite de générer un document Excel dans lequel sera recueilli ces informations. Si le document Excel existe déjà on n'en crée pas un nouveau.
 * Le document Excel devra comporter le nom de la série ou du film, la saison, la date de sortie et une occurrence pour chaque personne l'ayant regardé.
 
+### Si possible:
+
+* On prend en compte le "binge watching" c'est-à-dire le nombre d'épisode regardé d'affilés de la même série et le temps entre le premier épisode regardé et le dernier.
